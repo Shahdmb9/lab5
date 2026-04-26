@@ -61,8 +61,8 @@ public class StudentController {
                     return new ApiResponse("Second honor degree");
                 else if (student.getGPA()>3.25)
                     return new ApiResponse("Third honor degree");
-                else if(student.getGPA()>2.5)
-                    return new ApiResponse("Faild");
+                else
+                    return new ApiResponse("Does not have honor degree");
             }
         }
         return new ApiResponse("Student not found");

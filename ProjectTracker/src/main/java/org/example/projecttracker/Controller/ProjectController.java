@@ -29,7 +29,7 @@ public class ProjectController {
         for (int i = 0; i < projects.size(); i++) {
             if(projects.get(i).getId().equals(id)) {
                 projects.set(i, project);
-                return new ApiResponse("project updated successfully");
+                return new ApiResponse("project with id "+id+" updated successfully");
             }
         }
         return new ApiResponse("project not found");
@@ -40,7 +40,7 @@ public class ProjectController {
         for(Project project:projects) {
             if(project.getId().equals(id)) {
                 projects.remove(project);
-                return new ApiResponse("project deleted successfully");
+                return new ApiResponse("project with id "+id+" deleted successfully");
             }
         }
         return new ApiResponse("project not found");
@@ -51,7 +51,7 @@ public class ProjectController {
         for(Project project:projects) {
             if(project.getId().equals(id)) {
                 project.setStatus(!project.isStatus());
-                return new ApiResponse("project status updated successfully");
+                return new ApiResponse("project with id "+id+" status updated successfully to "+project.isStatus());
             }
         }
         return new ApiResponse("project not found");
